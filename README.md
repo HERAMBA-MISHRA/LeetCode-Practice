@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## String
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1796-second-largest-digit-in-a-string](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/HERAMBA-MISHRA/LeetCode-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
